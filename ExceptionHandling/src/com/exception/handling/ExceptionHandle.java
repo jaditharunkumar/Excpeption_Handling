@@ -5,7 +5,6 @@ import java.util.Scanner;
 public class ExceptionHandle {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-
 		try {
 			int totalmarks = 100;
 			int count = 0;
